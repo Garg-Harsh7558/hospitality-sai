@@ -1,0 +1,76 @@
+import { Hospital } from '../types/hospital';
+
+export const mockHospitals: Hospital[] = [
+  {
+    id: '1',
+    name: 'City General Hospital',
+    address: '123 Main Street, Downtown',
+    phone: '+1 (555) 123-4567',
+    totalBeds: 250,
+    availableBeds: 45,
+    emergencyService: true,
+    doctors: [
+      { id: 'd1', name: 'Dr. Sarah Johnson', specialization: 'Cardiology', available: true },
+      { id: 'd2', name: 'Dr. Michael Chen', specialization: 'Emergency Medicine', available: true },
+      { id: 'd3', name: 'Dr. Emily Rodriguez', specialization: 'Neurology', available: false },
+      { id: 'd4', name: 'Dr. James Wilson', specialization: 'Orthopedics', available: true },
+    ],
+  },
+  {
+    id: '2',
+    name: 'Memorial Medical Center',
+    address: '456 Oak Avenue, Westside',
+    phone: '+1 (555) 234-5678',
+    totalBeds: 180,
+    availableBeds: 12,
+    emergencyService: true,
+    doctors: [
+      { id: 'd5', name: 'Dr. Robert Brown', specialization: 'General Surgery', available: true },
+      { id: 'd6', name: 'Dr. Lisa Anderson', specialization: 'Pediatrics', available: true },
+      { id: 'd7', name: 'Dr. David Martinez', specialization: 'Internal Medicine', available: true },
+    ],
+  },
+  {
+    id: '3',
+    name: 'St. Mary\'s Hospital',
+    address: '789 Elm Street, Eastside',
+    phone: '+1 (555) 345-6789',
+    totalBeds: 320,
+    availableBeds: 78,
+    emergencyService: true,
+    doctors: [
+      { id: 'd8', name: 'Dr. Jennifer Lee', specialization: 'Oncology', available: true },
+      { id: 'd9', name: 'Dr. William Taylor', specialization: 'Radiology', available: false },
+      { id: 'd10', name: 'Dr. Amanda White', specialization: 'Anesthesiology', available: true },
+      { id: 'd11', name: 'Dr. Christopher Davis', specialization: 'Pulmonology', available: true },
+      { id: 'd12', name: 'Dr. Maria Garcia', specialization: 'Dermatology', available: true },
+    ],
+  },
+  {
+    id: '4',
+    name: 'Riverside Community Hospital',
+    address: '321 River Road, Northside',
+    phone: '+1 (555) 456-7890',
+    totalBeds: 150,
+    availableBeds: 5,
+    emergencyService: false,
+    doctors: [
+      { id: 'd13', name: 'Dr. Thomas Moore', specialization: 'Family Medicine', available: true },
+      { id: 'd14', name: 'Dr. Patricia Jackson', specialization: 'Obstetrics', available: true },
+    ],
+  },
+  {
+    id: '5',
+    name: 'Central Health Institute',
+    address: '654 Park Lane, Central District',
+    phone: '+1 (555) 567-8901',
+    totalBeds: 200,
+    availableBeds: 92,
+    emergencyService: true,
+    doctors: [
+      { id: 'd15', name: 'Dr. Richard Harris', specialization: 'Psychiatry', available: true },
+      { id: 'd16', name: 'Dr. Barbara Martin', specialization: 'Endocrinology', available: true },
+      { id: 'd17', name: 'Dr. Daniel Thompson', specialization: 'Gastroenterology', available: false },
+    ],
+  },
+];
